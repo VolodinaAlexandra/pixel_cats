@@ -1,0 +1,16 @@
+Library/ 
+Temp/ 
+Logs/ 
+UserSettings/ 
+Packages/ 
+Obj/ 
+Build/ 
+Builds/ 
+*.csproj 
+*.sln 
+*.userprefs 
+.idea/ 
+.vs/ 
+*.userprefs 
+.idea/ 
+.vs/ 
